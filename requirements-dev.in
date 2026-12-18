@@ -1,7 +1,7 @@
 # Pinned, hash-checked tools for linting, security scans, coverage and the release SBOM, used by CI
 # and pre-commit (regenerate with:
 #   uv pip compile --universal --python-version 3.11 --generate-hashes requirements-dev.in -o requirements-dev.lock)
-ruff==0.17.6
+ruff==0.17.7
 bandit[toml]
 pip-audit
 coverage[toml]
